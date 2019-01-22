@@ -71,7 +71,7 @@ public TimeSpan time_Left;
 private DateTime _registrationDate;
 ```
 
-#### 6. Do use singular names for enums. Exception: bit field enums.
+#### 6. Do use singular names for enums:
 
 ```csharp 
 // Correct
